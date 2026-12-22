@@ -62,3 +62,4 @@ Set up route profiles before anything else. A named profile per task type, with 
 Llamabot is a desktop application for routing chat to local language models. Model names and formats referenced belong to their respective projects. Behaviour may change between releases, so check the changelog after each update.
 
 <!-- m:3bab03c513 -->
+
